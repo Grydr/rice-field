@@ -10,8 +10,8 @@ export TMUX_TMPDIR=/var/tmp
 export GTK_USE_PORTAL=1
 
 # to support running gazebo & rviz2 on wayland
-export QT_QPA_PLATFORM="wayland;xcb"
-# export QT_QPA_PLATFORM=xcb
+# export QT_QPA_PLATFORM="wayland;xcb"
+export QT_QPA_PLATFORM=xcb
 
 export PATH=$PATH:$HOME/.local/bin
 

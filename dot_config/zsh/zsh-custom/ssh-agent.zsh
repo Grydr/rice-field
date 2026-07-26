@@ -1,3 +1,7 @@
+if [[ -n $CONTAINER_ID ]]; then
+    return
+fi
+
 if ! pgrep -u "$USER" ssh-agent > /dev/null; then
     ssh-agent -t 2h >! "$XDG_RUNTIME_DIR/ssh-agent.env"
 fi
