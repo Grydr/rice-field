@@ -1,3 +1,7 @@
+if [[ -n $CONTAINER_ID && $CONTAINER_ID != "ros-banyu" ]]; then
+    return
+fi
+
 ROS_DISTRO=humble
 if [[ -d "/opt/ros" ]]; then
     source /opt/ros/$ROS_DISTRO/setup.zsh
