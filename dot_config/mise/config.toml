@@ -18,7 +18,3 @@ opencode = "latest"
 
 [tool_alias]
 tldr = "github:tealdeer-rs/tealdeer"
-
-[shell_alias]
-tldr = "tealdeer"
-lg = "lazygit"
