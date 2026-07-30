@@ -2,14 +2,31 @@
 
 format = '$all$status$line_break$character'
 
+palette = "gruvbox_material_dark"
+
+# ── Gruvbox Material Dark palette ─────────────────────────────
+# For Medium variant, change background to "#282828"
+[palettes.gruvbox_material_dark]
+background = "#1d2021"
+foreground = "#d4be98"
+red = "#ea6962"
+green = "#a9b665"
+yellow = "#d8a657"
+blue = "#7daea3"
+purple = "#d3869b"
+aqua = "#89b482"
+orange = "#e78a4e"
+gray = "#928374"
+light_gray = "#a89984"
+
+# ── Character ─────────────────────────────────────────────────
 [character]
-# Note the use of Catppuccin color 'peach'
-success_symbol = "[[󰄛 ❯](bold green)](peach)"
-error_symbol = "[[󰄛 ❯](bold red)](peach)"
-vimcmd_symbol = "[󰄛 ❮](subtext1)" # For use with zsh-vi-mode
+success_symbol = "[[󰄛 ❯](bold green)](orange)"
+error_symbol   = "[[󰄛 ❯](bold red)](orange)"
+vimcmd_symbol  = "[󰄛 ❮](gray)"
 
 [directory]
-style = "fg:#a4bbef"
+style = "blue"                           # replaces the old hex #a4bbef
 format = '\[[$path]($style)[$read_only]($read_only_style)\]'
 truncation_length = 0
 truncate_to_repo = false

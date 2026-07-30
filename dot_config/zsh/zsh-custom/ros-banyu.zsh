@@ -9,7 +9,7 @@ fi
 
 ardupilot_ws_dir="$HOME/Dev/ardupilot_ws"
 if [[ -d $ardupilot_ws_dir/ardupilot ]]; then
-    source $HOME/Dev/ardupilot_ws/ardupilot/Tools/completion/completion.zsh
+    source $ardupilot_ws_dir/ardupilot/Tools/completion/completion.zsh
 fi
 
 export PATH=/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:$PATH

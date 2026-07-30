@@ -15,6 +15,7 @@ lazygit = "latest"
 topgrade = "latest"
 uv = "latest"
 opencode = "latest"
+agy = "latest"
 
 [tool_alias]
 tldr = "github:tealdeer-rs/tealdeer"
