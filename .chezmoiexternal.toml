@@ -1,0 +1,5 @@
+[".config/nvim"]
+type = "git-repo"
+url = "git@github.com:Grydr/nvim-rice.git"
+refreshPeriod = "24h"
+clone.args = ["-bLazyVim"]
