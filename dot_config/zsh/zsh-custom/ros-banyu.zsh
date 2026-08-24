@@ -1,10 +1,14 @@
-if [[ -n $CONTAINER_ID && $CONTAINER_ID != "ros-banyu" ]]; then
+if [[ -n $CONTAINER_ID && $CONTAINER_ID != "*ros*" ]]; then
     return
+fi
+
+if command -v zoxide >/dev/null; then
+    eval "$(zoxide init zsh --cmd cd)"
 fi
 
 ROS_DISTRO=humble
 if [[ -d "/opt/ros" ]]; then
-    source /opt/ros/$ROS_DISTRO/setup.zsh
+    source /opt/ros/$ROS_DISTRO/setup.sh
 fi
 
 ardupilot_ws_dir="$HOME/Dev/ardupilot_ws"

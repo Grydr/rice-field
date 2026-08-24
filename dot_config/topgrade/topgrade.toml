@@ -77,7 +77,7 @@ run_in_tmux = true
 tmux_session_mode = "attach_always"
 
 # Cleanup temporary or old files (default: false)
-# cleanup = true
+cleanup = true
 
 # Send a notification for every step (default: false)
 # notify_each_step = false
@@ -348,3 +348,8 @@ show_arch_news = true
 # and the update will be installed system-wide, i.e., available to all users.
 # (default: false)
 # use_sudo = false
+
+[flutter]
+# If this is set to true, the `--force` flag is added to `flutter upgrade`.
+# (default: false)
+force = true

@@ -15,14 +15,6 @@ export QT_QPA_PLATFORM=xcb
 
 export PATH=$PATH:$HOME/.local/bin
 
-if command -v flutter >/dev/null || command -v dart >/dev/null; then
-    export PATH=$PATH:$HOME/.pub-cache/bin
-fi
-
-if (( $+commands[fvm] )); then
-    export PATH=$PATH:"$HOME/.local/share/fvm/default/bin"
-fi
-
 export NVM_LAZY_LOAD=true
 export NVM_COMPLETION=true
 

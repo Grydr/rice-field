@@ -7,7 +7,7 @@ if command -v mise >/dev/null; then
     eval "$(mise completion zsh)"
 fi
 
-if (( $+commands[starship] )); then
+if command -v starship > /dev/null; then
     eval "$(starship init zsh)"
     eval "$(starship completions zsh)"
 fi

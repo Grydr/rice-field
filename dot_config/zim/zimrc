@@ -55,7 +55,7 @@ zmodule zsh-users/zsh-history-substring-search
 zmodule zsh-users/zsh-autosuggestions
 
 zmodule ohmyzsh/ohmyzsh --root plugins/sudo
-zmodule kiesman99/zim-zoxide
+zmodule vietz-dev/zim-zoxide
 zmodule exa
 zmodule fzf
 zmodule lukechilds/zsh-nvm
