@@ -34,11 +34,16 @@ alias vbox-modprobe='sudo modprobe vboxdrv'
 alias hx='helix'
 alias nv='nvim'
 alias bt='bluetoothctl'
-alias lg='lazygit'
+
+if command -v lazygit >/dev/null; then
+    alias lg='lazygit'
+fi
 
 alias chmod='chmod --preserve-root'
 alias chown='chown --preserve-root'
 
-alias dnfdep='dnf rq --providers-of=requires'
-
 alias zshtime='time ZSH_DEBUGRC=1 zsh -i -c exit'
+
+if [[ $OS == *"Fedora"* ]]; then
+    alias dnfdep='dnf rq --providers-of=requires'
+fi
