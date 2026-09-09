@@ -1,6 +1,6 @@
 BasedOnStyle: "Google"
 IndentWidth: 4
-ColumnLimit: 120
+ColumnLimit: 160
 AccessModifierOffset: -4
 Cpp11BracedListStyle: Block
 SpaceBeforeCpp11BracedList: true
