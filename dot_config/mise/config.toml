@@ -16,6 +16,7 @@ topgrade = "latest"
 uv = "latest"
 opencode = "latest"
 agy = "latest"
+codex = "latest"
 
 [tool_alias]
 tldr = "github:tealdeer-rs/tealdeer"
