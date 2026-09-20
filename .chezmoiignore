@@ -1,1 +1,16 @@
 README.md
+
+# Opencode
+.config/opencode/node_modules
+.config/opencode/skills
+.config/opencode/package.json
+.config/opencode/package-lock.json
+.config/opencode/package.jsonc.bak
+.config/opencode/opencode.jsonc.bak
+.config/opencode/bun.lock
+.config/opencode/tui.json.bak
+.config/opencode/.gitignore
+.config/opencode/.oh-my-opencode-slim
+
+# Zim
+.config/zim/zim

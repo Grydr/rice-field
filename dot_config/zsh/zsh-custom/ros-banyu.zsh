@@ -1,4 +1,4 @@
-if [[ -n $CONTAINER_ID && $CONTAINER_ID != *"ros"* ]]; then
+if [[ -z $CONTAINER_ID && -z $ROS_DISTRO ]]; then
     return
 fi
 

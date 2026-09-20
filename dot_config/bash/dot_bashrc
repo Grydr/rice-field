@@ -14,7 +14,7 @@ alias cls="clear"
 if [ -n "$BASH_VERSION" ]; then
     bash_config_path="$HOME/.config/bash"
     if [[ -n $CONTAINER_ID ]]; then
-        if [[ $CONTAINER_ID == *"banyu"* ]]; then
+        if [[ -n $ROS_DISTRO ]]; then
             source ${bash_config_path}/bashrc.ros-banyu
         else
             source ${bash_config_path}/bashrc.base
