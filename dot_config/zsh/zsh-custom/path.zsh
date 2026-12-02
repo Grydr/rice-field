@@ -27,3 +27,7 @@ if command -v ccache >/dev/null; then
 fi
 
 export GOPATH="$HOME/.local/share/go"
+
+if command -v kitty >/dev/null; then
+    export TERM=kitty
+fi

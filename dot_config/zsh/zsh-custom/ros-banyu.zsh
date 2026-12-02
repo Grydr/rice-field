@@ -15,6 +15,11 @@ if [[ -d $ardupilot_ws_dir/ardupilot ]]; then
     source $ardupilot_ws_dir/ardupilot/Tools/completion/completion.zsh
 fi
 
+if [[ -d $ardupilot_ws_dir/ardupilot/.venv ]]; then
+    venv_path=$(realpath $ardupilot_ws_dir/ardupilot/.venv)
+    source $venv_path/bin/activate
+fi
+
 export PATH=/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:$PATH
 export PATH=/usr/lib/ccache:$PATH
 export PATH="${ardupilot_ws_dir}/ardupilot/build/sitl/bin":$PATH
