@@ -2,22 +2,21 @@
 
 format = '$all$status$line_break$character'
 
-palette = "gruvbox_material_dark"
+palette = "nord"
 
-# ── Gruvbox Material Dark palette ─────────────────────────────
-# For Medium variant, change background to "#282828"
-[palettes.gruvbox_material_dark]
-background = "#1d2021"
-foreground = "#d4be98"
-red = "#ea6962"
-green = "#a9b665"
-yellow = "#d8a657"
-blue = "#7daea3"
-purple = "#d3869b"
-aqua = "#89b482"
-orange = "#e78a4e"
-gray = "#928374"
-light_gray = "#a89984"
+# ── Nord palette ──────────────────────────────────────────────
+[palettes.nord]
+background = "#2E3440"
+foreground = "#D8DEE9"
+red = "#BF616A"
+green = "#A3BE8C"
+yellow = "#EBCB8B"
+blue = "#81A1C1"
+purple = "#B48EAD"
+aqua = "#88C0D0"
+orange = "#D08770"
+gray = "#616E88"
+light_gray = "#D8DEE9"
 
 # ── Character ─────────────────────────────────────────────────
 [character]

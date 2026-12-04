@@ -10,3 +10,8 @@ hash = "d9da921c3bd37ba32ee27a8a7a40461f"
 use = "matt-dong-123/gruvbox-material"
 rev = "e0fd2d8"
 hash = "8f46ca96c0bbe1bdfb4fa201dd5eed4b"
+
+[[flavor.deps]]
+use = "AdithyanA2005/nord"
+rev = "5bafa82"
+hash = "5b64f098ab4b867de90561685c8f9b32"

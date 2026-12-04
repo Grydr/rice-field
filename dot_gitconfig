@@ -14,6 +14,8 @@
 [delta]
     navigate = true    # use n and N to move between diff sections
     side-by-side = true
+    syntax-theme = Nord
+    dark = true
 
 [merge]
     conflictstyle = diff3

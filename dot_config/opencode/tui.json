@@ -1,4 +1,6 @@
 {
+  "$schema": "https://opencode.ai/tui.json",
+  "theme": "nord",
   "plugin": [
     "oh-my-opencode-slim",
     "file:///home/gryd/.config/opencode/plugins/orca-opencode-status-tui/tui.js"
