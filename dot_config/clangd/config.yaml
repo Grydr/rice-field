@@ -1,0 +1,4 @@
+CompileFlags:
+  Add: [
+    -I/home/gryd/Sources/vcpkg/installed/x64-linux/include/
+  ]
