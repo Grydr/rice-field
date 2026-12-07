@@ -18,6 +18,7 @@ opencode = "latest"
 agy = "latest"
 codex = "latest"
 claude-code = "latest"
+rtk = "latest"
 
 [tool_alias]
 tldr = "github:tealdeer-rs/tealdeer"
