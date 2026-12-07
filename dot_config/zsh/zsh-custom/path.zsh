@@ -3,9 +3,8 @@ export XDG_DATA_DIRS="/var/lib/flatpak/exports/share:$XDG_DATA_DIRS"
 export XDG_DATA_DIRS="$HOME/.local/share/flatpak/exports/share:$XDG_DATA_DIRS"
 export XDG_CONFIG_HOME=$HOME/.config
 export XDG_STATE_HOME=$HOME/.local/state
-export XDG_RUNTIME_DIR=/run/user/1000
+export XDG_RUNTIME_DIR="${XDG_RUNTIME_DIR:-/run/user/$(id -u)}"
 
-export WAYLAND_DISPLAY=wayland-0
 export TMUX_TMPDIR=/var/tmp
 export GTK_USE_PORTAL=1
 

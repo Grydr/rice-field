@@ -1,4 +1,7 @@
 if [[ -n $CONTAINER_ID ]]; then
+    if [[ ! -S "$SSH_AUTH_SOCK" && -r "$XDG_RUNTIME_DIR/ssh-agent.env" ]]; then
+        source "$XDG_RUNTIME_DIR/ssh-agent.env" >/dev/null
+    fi
     return
 fi
 
@@ -14,6 +17,6 @@ fi
 if ! pgrep -u "$USER" ssh-agent > /dev/null; then
     ssh-agent -t 2h >! "$XDG_RUNTIME_DIR/ssh-agent.env"
 fi
-if [ ! -f "$SSH_AUTH_SOCK" ]; then
+if [[ ! -S "$SSH_AUTH_SOCK" && -r "$XDG_RUNTIME_DIR/ssh-agent.env" ]]; then
     source "$XDG_RUNTIME_DIR/ssh-agent.env" >/dev/null
 fi
